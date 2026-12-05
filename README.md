@@ -30,6 +30,7 @@ Its prompts and answer lists are written for Play Squillion. They are not copied
 | Path | What it is |
 | --- | --- |
 | [`practice-board/board.js`](practice-board/board.js) | The client script that runs the board: answer matching (case, accents, plurals, UK/US spellings, small typos), the 25-second clock, scoring and the end screen. |
+| [`practice-board/climber.js`](practice-board/climber.js) | The climbing squirrel on the height gauge, drawn in code: a bounding gait with the paws pinned to the bark, a tail on a spring, pauses with a head turn or tail flick, and a head-first descent when a new run starts. |
 | [`docs/scoring.md`](docs/scoring.md) | How each accepted answer gets its rarity tier. |
 | [`docs/board-format.md`](docs/board-format.md) | The JSON format of one daily board. |
 
